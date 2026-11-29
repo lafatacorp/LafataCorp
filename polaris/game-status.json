@@ -3,13 +3,13 @@
   "focus": {
     "away": "UTA",
     "away_score": 3,
-    "away_sog": 26,
-    "detail": "3rd \u00b7 11:40",
+    "away_sog": 29,
+    "detail": "3rd \u00b7 06:27",
     "game_id": "2026020424",
     "game_state": "LIVE",
     "home": "DAL",
     "home_score": 5,
-    "home_sog": 25,
+    "home_sog": 26,
     "matchup": "UTA at DAL",
     "score": "UTA 3 - DAL 5",
     "start_label": "Sat \u00b7 Nov 28 \u00b7 7:00 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-11-29T03:30:08.356509+00:00",
+  "updated_at": "2026-11-29T03:39:22.798598+00:00",
   "version": 1
 }
