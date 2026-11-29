@@ -6,7 +6,7 @@
     "away_sog": null,
     "detail": "Final",
     "game_id": "2026020424",
-    "game_state": "FINAL",
+    "game_state": "OFF",
     "home": "DAL",
     "home_score": 7,
     "home_sog": null,
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-11-29T03:58:39.999553+00:00",
+  "updated_at": "2026-11-29T04:47:08.587109+00:00",
   "version": 1
 }
