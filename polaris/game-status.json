@@ -2,16 +2,16 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "UTA",
-    "away_score": 0,
-    "away_sog": 9,
-    "detail": "1st \u00b7 09:49",
+    "away_score": 2,
+    "away_sog": 13,
+    "detail": "1st \u00b7 04:56",
     "game_id": "2026020424",
     "game_state": "LIVE",
     "home": "DAL",
     "home_score": 1,
-    "home_sog": 5,
+    "home_sog": 6,
     "matchup": "UTA at DAL",
-    "score": "UTA 0 - DAL 1",
+    "score": "UTA 2 - DAL 1",
     "start_label": "Sat \u00b7 Nov 28 \u00b7 7:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-11-29T01:32:26.482037+00:00",
+  "updated_at": "2026-11-29T01:41:17.903349+00:00",
   "version": 1
 }
