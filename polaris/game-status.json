@@ -6,7 +6,7 @@
     "away_sog": null,
     "detail": "Sat \u00b7 Nov 28 \u00b7 7:00 PM CT",
     "game_id": "2026020424",
-    "game_state": "FUT",
+    "game_state": "PRE",
     "home": "DAL",
     "home_score": null,
     "home_sog": null,
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-11-28T16:05:29.940950+00:00",
+  "updated_at": "2026-11-29T00:30:27.652613+00:00",
   "version": 1
 }
