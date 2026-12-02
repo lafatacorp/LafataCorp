@@ -1,0 +1,21 @@
+{
+  "artifact": "Polaris_Public_Postgame_Receipt",
+  "card_count": 19,
+  "game_id": "2026020442",
+  "gates": {
+    "all_package_gates_passed": true,
+    "game_in_season_aggregate": true,
+    "manifest_game_matches": true,
+    "package_has_cards": true,
+    "package_passed": true,
+    "production_mode": true,
+    "season_aggregate_passed": true,
+    "source_package_did_not_publish": true
+  },
+  "generated_at": "2026-12-02T06:34:50.350572+00:00",
+  "package_manifest_sha256": "236fac8f9e3579ab0a6abcd39f253beddb174d632bff0291974f345bca6bba2c",
+  "season_aggregate_sha256": "d50caa6a4a241b5da056e07b22d17c45e9b80a6e5bb93d417efc2bf942429061",
+  "shot_map_sha256": "689ceb3a0dbcf91d51fab978a9f5103cd5f3ae5baa512bf26be725d22881c306",
+  "status": "PASS_PUBLICATION_GATES",
+  "version": 1
+}
