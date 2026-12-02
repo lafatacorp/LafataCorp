@@ -3,13 +3,13 @@
   "focus": {
     "away": "DAL",
     "away_score": 3,
-    "away_sog": 30,
-    "detail": "3rd \u00b7 14:32",
+    "away_sog": 31,
+    "detail": "3rd \u00b7 10:21",
     "game_id": "2026020442",
     "game_state": "LIVE",
     "home": "SEA",
     "home_score": 1,
-    "home_sog": 10,
+    "home_sog": 12,
     "matchup": "DAL at SEA",
     "score": "DAL 3 - SEA 1",
     "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Thu \u00b7 Dec 3 \u00b7 9:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-02T04:45:24.825823+00:00",
+  "updated_at": "2026-12-02T04:53:59.553683+00:00",
   "version": 1
 }
