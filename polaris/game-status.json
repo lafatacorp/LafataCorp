@@ -2,16 +2,16 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "DAL",
-    "away_score": 0,
-    "away_sog": 3,
-    "detail": "1st \u00b7 12:21",
+    "away_score": 1,
+    "away_sog": 8,
+    "detail": "1st \u00b7 06:22",
     "game_id": "2026020442",
     "game_state": "LIVE",
     "home": "SEA",
     "home_score": 0,
     "home_sog": 1,
     "matchup": "DAL at SEA",
-    "score": "DAL 0 - SEA 0",
+    "score": "DAL 1 - SEA 0",
     "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Thu \u00b7 Dec 3 \u00b7 9:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-02T03:00:39.658367+00:00",
+  "updated_at": "2026-12-02T03:09:25.685616+00:00",
   "version": 1
 }
