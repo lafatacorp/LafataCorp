@@ -5,7 +5,7 @@
       "goalie_id": 8479979,
       "goalie_name": "Jake Oettinger",
       "image": "jake_oettinger_social.png",
-      "image_sha256": "f21e8b7e13a11233e05341ed14a48657bcff8787b0ed2a404dee13a5de1c5e7d",
+      "image_sha256": "3248994ff6b6cb8d9963f8dfcd3f959bd691e4714258fd305316b2ef2f893986",
       "interpretation": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
       "outcome_variance_status": "WITHIN_HISTORICALLY_CALIBRATED_90_BAND",
       "persistence_status": "PERSISTENCE_NOT_ACTIONABLE_FOR_TALENT",
@@ -22,11 +22,11 @@
       "sample_label": "SMALL_SAMPLE"
     }
   ],
-  "generated_at": "2026-12-02T05:19:58.773547+00:00",
+  "generated_at": "2026-12-02T05:29:08.718290+00:00",
   "public_scope": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
   "season": "20262027",
-  "source_results_contract_sha256": "9537d5349a1889303a68c231ccb0ad8a2109f9ced3e45a862c47dbf1041bed16",
-  "source_uncertainty_contract_sha256": "b685fb8b4ae83ce3c7439ba4e805148b147a43ed9474f4dbce6d8c997ac8f50e",
+  "source_results_contract_sha256": "ae744f0df1e0d17ae66b383c1691bf21780cdb346e956dc2e315d58c8a696644",
+  "source_uncertainty_contract_sha256": "07aec26c8fc00ff4f36cbe2675a36af73d354b674d1f3c1588fa4f25abd4bca8",
   "status": "PASS_GOVERNED_RENDER",
   "version": "goalie_season_card_renderer_v3_20261016"
 }
