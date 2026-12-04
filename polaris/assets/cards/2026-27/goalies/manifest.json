@@ -15,18 +15,18 @@
       "goalie_id": 8479193,
       "goalie_name": "Casey DeSmith",
       "image": "casey_desmith_social.png",
-      "image_sha256": "f6ebc9eae01cc1684f415b7148972c57f7d8d60736faa4bc61a6e076da0d2b38",
+      "image_sha256": "2ece399eae12716a4822065848362b6d075c3bde6d59bd97028a56697517480b",
       "interpretation": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
       "outcome_variance_status": "WITHIN_HISTORICALLY_CALIBRATED_90_BAND",
       "persistence_status": "PERSISTENCE_NOT_ACTIONABLE_FOR_TALENT",
       "sample_label": "SMALL_SAMPLE"
     }
   ],
-  "generated_at": "2026-12-04T06:15:17.389404+00:00",
+  "generated_at": "2026-12-04T06:24:27.732060+00:00",
   "public_scope": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
   "season": "20262027",
-  "source_results_contract_sha256": "437ac3b75e1fafd728280a494bb98585103e40c0da5062d90a81fdbed9faf06e",
-  "source_uncertainty_contract_sha256": "6aa64987e95c5ab81f10bf39c3d151ad4dd7ef84b7c7729f7d3ed18852cd527b",
+  "source_results_contract_sha256": "7d2825d1ab998f09b89f8b6d9298aeade298be46c46cd688972d23169d204b8f",
+  "source_uncertainty_contract_sha256": "3c01f5d6337fda7741663832f2ead2aa2f2bc328b00411068febd03453435024",
   "status": "PASS_GOVERNED_RENDER",
   "version": "goalie_season_card_renderer_v3_20261016"
 }
