@@ -6,7 +6,7 @@
     "away_sog": null,
     "detail": "Final",
     "game_id": "2026020457",
-    "game_state": "FINAL",
+    "game_state": "OFF",
     "home": "SEA",
     "home_score": 4,
     "home_sog": null,
@@ -30,6 +30,6 @@
     "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-04T05:48:02.091292+00:00",
+  "updated_at": "2026-12-04T06:15:53.494964+00:00",
   "version": 1
 }
