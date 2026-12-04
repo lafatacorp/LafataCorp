@@ -2,21 +2,6 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "DAL",
-    "away_score": 4,
-    "away_sog": null,
-    "detail": "Final",
-    "game_id": "2026020442",
-    "game_state": "OFF",
-    "home": "SEA",
-    "home_score": 2,
-    "home_sog": null,
-    "matchup": "DAL at SEA",
-    "score": "DAL 4 - SEA 2",
-    "start_label": "Tue \u00b7 Dec 1 \u00b7 8:40 PM CT",
-    "state_label": "Latest result"
-  },
-  "next": {
-    "away": "DAL",
     "away_score": null,
     "away_sog": null,
     "detail": "Thu \u00b7 Dec 3 \u00b7 9:00 PM CT",
@@ -28,8 +13,23 @@
     "matchup": "DAL at SEA",
     "score": "DAL at SEA",
     "start_label": "Thu \u00b7 Dec 3 \u00b7 9:00 PM CT",
+    "state_label": "Today's game"
+  },
+  "next": {
+    "away": "DAL",
+    "away_score": null,
+    "away_sog": null,
+    "detail": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
+    "game_id": "2026020475",
+    "game_state": "FUT",
+    "home": "VAN",
+    "home_score": null,
+    "home_sog": null,
+    "matchup": "DAL at VAN",
+    "score": "DAL at VAN",
+    "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-02T05:57:15.458187+00:00",
+  "updated_at": "2026-12-04T02:21:38.398348+00:00",
   "version": 1
 }
