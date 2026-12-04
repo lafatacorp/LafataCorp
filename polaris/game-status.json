@@ -4,14 +4,14 @@
     "away": "DAL",
     "away_score": 1,
     "away_sog": 8,
-    "detail": "1st \u00b7 04:17",
+    "detail": "1st \u00b7 15:07",
     "game_id": "2026020457",
     "game_state": "LIVE",
     "home": "SEA",
-    "home_score": 1,
-    "home_sog": 5,
+    "home_score": 2,
+    "home_sog": 8,
     "matchup": "DAL at SEA",
-    "score": "DAL 1 - SEA 1",
+    "score": "DAL 1 - SEA 2",
     "start_label": "Thu \u00b7 Dec 3 \u00b7 9:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-04T03:40:46.610713+00:00",
+  "updated_at": "2026-12-04T03:49:35.252374+00:00",
   "version": 1
 }
