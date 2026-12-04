@@ -5,7 +5,7 @@
       "goalie_id": 8479979,
       "goalie_name": "Jake Oettinger",
       "image": "jake_oettinger_social.png",
-      "image_sha256": "3248994ff6b6cb8d9963f8dfcd3f959bd691e4714258fd305316b2ef2f893986",
+      "image_sha256": "3288ed389d7da445ecc7dc35df83a4114db514023c8aed84cc6942ec988cfad6",
       "interpretation": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
       "outcome_variance_status": "WITHIN_HISTORICALLY_CALIBRATED_90_BAND",
       "persistence_status": "PERSISTENCE_NOT_ACTIONABLE_FOR_TALENT",
@@ -15,18 +15,18 @@
       "goalie_id": 8479193,
       "goalie_name": "Casey DeSmith",
       "image": "casey_desmith_social.png",
-      "image_sha256": "247aad83a022dbab19482c2cd98d00d3ca6b3211d3cedc7e275834eae4759053",
+      "image_sha256": "f6ebc9eae01cc1684f415b7148972c57f7d8d60736faa4bc61a6e076da0d2b38",
       "interpretation": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
       "outcome_variance_status": "WITHIN_HISTORICALLY_CALIBRATED_90_BAND",
       "persistence_status": "PERSISTENCE_NOT_ACTIONABLE_FOR_TALENT",
       "sample_label": "SMALL_SAMPLE"
     }
   ],
-  "generated_at": "2026-12-04T05:38:06.214204+00:00",
+  "generated_at": "2026-12-04T05:47:23.853300+00:00",
   "public_scope": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
   "season": "20262027",
-  "source_results_contract_sha256": "ae744f0df1e0d17ae66b383c1691bf21780cdb346e956dc2e315d58c8a696644",
-  "source_uncertainty_contract_sha256": "2c397486d1ca4b261c1759bcde7d50a204790070a99f18fe70b3686576c4c2ed",
+  "source_results_contract_sha256": "3b3492de244e1277c897b0a98bb9d241eb032f47b2ff05d979da6204aca40c37",
+  "source_uncertainty_contract_sha256": "c11b04b5f8f1958b3599889dd4ecacfd9e0aaac5b4866aadeb056bbce0f5dd20",
   "status": "PASS_GOVERNED_RENDER",
   "version": "goalie_season_card_renderer_v3_20261016"
 }
