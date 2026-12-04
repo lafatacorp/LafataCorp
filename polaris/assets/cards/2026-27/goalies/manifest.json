@@ -22,11 +22,11 @@
       "sample_label": "SMALL_SAMPLE"
     }
   ],
-  "generated_at": "2026-12-04T06:42:49.759869+00:00",
+  "generated_at": "2026-12-04T06:52:04.718559+00:00",
   "public_scope": "DESCRIPTIVE_OUTCOME_VARIANCE_ONLY",
   "season": "20262027",
   "source_results_contract_sha256": "7d2825d1ab998f09b89f8b6d9298aeade298be46c46cd688972d23169d204b8f",
-  "source_uncertainty_contract_sha256": "cb373612b4450e7bfd4de4a8f030555923714a8c7d2edd994bae0b570f431058",
+  "source_uncertainty_contract_sha256": "7c021fa243058c925ae12b62cf8445d19cea52ceec5887b6c05404586d9c7b83",
   "status": "PASS_GOVERNED_RENDER",
   "version": "goalie_season_card_renderer_v3_20261016"
 }
