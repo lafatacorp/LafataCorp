@@ -34,7 +34,7 @@
   "forward_evaluation": {
     "adjudicated_holds": 1,
     "held_games": 9,
-    "pass_games": 361,
+    "pass_games": 365,
     "status": "ACCUMULATING"
   },
   "gates": {
@@ -46,7 +46,7 @@
     "shot_generation_accumulation_integrity": true,
     "special_teams_accumulation_integrity": true
   },
-  "generated_at": "2026-12-04T16:05:31.837602+00:00",
+  "generated_at": "2026-12-05T16:05:17.178599+00:00",
   "model_evidence": {
     "finishing": "HOLD_ALL_POSITION_LANES",
     "goalie_results": "PASS_PUBLIC_DESCRIPTIVE_RESULTS",
@@ -277,11 +277,11 @@
   "source_hashes": {
     "archive": "2c707b160845c452d3921377adae731a8a7c9ed47a892e064186e6844516c1ea",
     "archive_receipt": "2139453acb7f8bc2954cfef5f8da1de06ade3aab51e4028ec8c82c82164a18e2",
-    "forward_accumulation": "ea4be546acbb088da3195fb01d94b0529e36fb719c00a3aff7f4bad5e745bb31",
+    "forward_accumulation": "d86fd93f6fa141735a2969f90a67cf3760775e472b626b1307ec12c500753bec",
     "goalie_descriptive_results": "0c316c0e511e1acd7d9426a5c35f5eaa542b9b640d56180c8f317a57335c87a6",
     "offense_chain": "c4d922d23ed34f09763cdebe22623b3a9c2a5e32ce3dc587b6722de48db7cd47",
-    "shot_generation_accumulation": "d5eed831c3f43e0fa226fa232d279ea4c4b254bb0b02b6ca1e8f33e104e9ca5b",
-    "special_teams_accumulation": "c0620de2c2c50fc02419ed6fb0cb3f85e504d9da9f9fcecf13c8167bf0bf4e82"
+    "shot_generation_accumulation": "4e280bdbed2736be421cc70885ef67f285b979a365324a6532d43df815e5c14f",
+    "special_teams_accumulation": "d3707bc7dcb0eff12e678e1987e410ae20a1b0383fde1a7f7313f410e89a0442"
   },
   "status": "PUBLIC_DESCRIPTIVE_CARDS_READY_MODEL_COMPONENTS_PENDING",
   "version": "public_dallas_card_evidence_v2_20261015"
