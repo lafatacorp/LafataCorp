@@ -4,14 +4,14 @@
     "away": "DAL",
     "away_score": 2,
     "away_sog": 14,
-    "detail": "2nd \u00b7 20:00",
+    "detail": "2nd \u00b7 15:02",
     "game_id": "2026020475",
     "game_state": "LIVE",
     "home": "VAN",
-    "home_score": 0,
-    "home_sog": 3,
+    "home_score": 1,
+    "home_sog": 8,
     "matchup": "DAL at VAN",
-    "score": "DAL 2 - VAN 0",
+    "score": "DAL 2 - VAN 1",
     "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-06T04:02:41.477792+00:00",
+  "updated_at": "2026-12-06T04:12:03.516961+00:00",
   "version": 1
 }
