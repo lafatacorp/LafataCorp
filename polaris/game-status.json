@@ -2,16 +2,16 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "DAL",
-    "away_score": 2,
-    "away_sog": 15,
-    "detail": "2nd \u00b7 09:44",
+    "away_score": 3,
+    "away_sog": 17,
+    "detail": "2nd \u00b7 06:22",
     "game_id": "2026020475",
     "game_state": "LIVE",
     "home": "VAN",
     "home_score": 1,
-    "home_sog": 8,
+    "home_sog": 9,
     "matchup": "DAL at VAN",
-    "score": "DAL 2 - VAN 1",
+    "score": "DAL 3 - VAN 1",
     "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-06T04:21:04.407140+00:00",
+  "updated_at": "2026-12-06T04:30:09.264824+00:00",
   "version": 1
 }
