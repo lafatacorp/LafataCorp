@@ -3,13 +3,13 @@
   "focus": {
     "away": "DAL",
     "away_score": 5,
-    "away_sog": 24,
-    "detail": "3rd \u00b7 10:24",
+    "away_sog": 30,
+    "detail": "3rd \u00b7 03:35",
     "game_id": "2026020475",
-    "game_state": "LIVE",
+    "game_state": "CRIT",
     "home": "VAN",
     "home_score": 2,
-    "home_sog": 11,
+    "home_sog": 12,
     "matchup": "DAL at VAN",
     "score": "DAL 5 - VAN 2",
     "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-06T05:17:56.089593+00:00",
+  "updated_at": "2026-12-06T05:28:40.629148+00:00",
   "version": 1
 }
