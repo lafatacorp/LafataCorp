@@ -3,8 +3,8 @@
   "focus": {
     "away": "DAL",
     "away_score": 2,
-    "away_sog": 14,
-    "detail": "2nd \u00b7 15:02",
+    "away_sog": 15,
+    "detail": "2nd \u00b7 09:44",
     "game_id": "2026020475",
     "game_state": "LIVE",
     "home": "VAN",
@@ -30,6 +30,6 @@
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-06T04:12:03.516961+00:00",
+  "updated_at": "2026-12-06T04:21:04.407140+00:00",
   "version": 1
 }
