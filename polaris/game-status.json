@@ -3,17 +3,17 @@
   "focus": {
     "away": "DAL",
     "away_score": 5,
-    "away_sog": 30,
-    "detail": "3rd \u00b7 03:35",
+    "away_sog": null,
+    "detail": "Final",
     "game_id": "2026020475",
-    "game_state": "CRIT",
+    "game_state": "OFF",
     "home": "VAN",
     "home_score": 2,
-    "home_sog": 12,
+    "home_sog": null,
     "matchup": "DAL at VAN",
     "score": "DAL 5 - VAN 2",
     "start_label": "Sat \u00b7 Dec 5 \u00b7 9:00 PM CT",
-    "state_label": "Live now"
+    "state_label": "Latest result"
   },
   "next": {
     "away": "TOR",
@@ -30,6 +30,6 @@
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-06T05:28:40.629148+00:00",
+  "updated_at": "2026-12-06T06:07:34.492008+00:00",
   "version": 1
 }
