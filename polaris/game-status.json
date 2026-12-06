@@ -4,7 +4,7 @@
     "away": "DAL",
     "away_score": 4,
     "away_sog": 20,
-    "detail": "2nd \u00b7 08:20",
+    "detail": "3rd \u00b7 20:00",
     "game_id": "2026020475",
     "game_state": "LIVE",
     "home": "VAN",
@@ -30,6 +30,6 @@
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-06T04:50:37.496950+00:00",
+  "updated_at": "2026-12-06T04:59:47.278113+00:00",
   "version": 1
 }
