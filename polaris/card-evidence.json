@@ -46,7 +46,7 @@
     "shot_generation_accumulation_integrity": true,
     "special_teams_accumulation_integrity": true
   },
-  "generated_at": "2026-12-09T16:05:05.881077+00:00",
+  "generated_at": "2026-12-09T23:50:47.976331+00:00",
   "model_evidence": {
     "finishing": "HOLD_ALL_POSITION_LANES",
     "goalie_results": "PASS_PUBLIC_DESCRIPTIVE_RESULTS",
@@ -277,10 +277,10 @@
   "source_hashes": {
     "archive": "2c707b160845c452d3921377adae731a8a7c9ed47a892e064186e6844516c1ea",
     "archive_receipt": "2139453acb7f8bc2954cfef5f8da1de06ade3aab51e4028ec8c82c82164a18e2",
-    "forward_accumulation": "e6705dba52cb52dc5f8b3c7661e1f15bcdec7927f4e0abc900dc5fd912a9d46b",
+    "forward_accumulation": "6ce29c7839d36fed694c435ad65d07f019024d8b00a54d6d017403dbc21eee3b",
     "goalie_descriptive_results": "0c316c0e511e1acd7d9426a5c35f5eaa542b9b640d56180c8f317a57335c87a6",
     "offense_chain": "c4d922d23ed34f09763cdebe22623b3a9c2a5e32ce3dc587b6722de48db7cd47",
-    "shot_generation_accumulation": "2ab8cdb2b95a04c176b55f87bf124409a182432ed37a1aba8d163da4e55a3bc0",
+    "shot_generation_accumulation": "900f589af7a531c82bde785e9db4668335bab5610804574297a206e6206bed2e",
     "special_teams_accumulation": "a89affd84f26b2aed665746a3a544dbf781c860d2a4fe20e482bd417b1c1954b"
   },
   "status": "PUBLIC_DESCRIPTIVE_CARDS_READY_MODEL_COMPONENTS_PENDING",
