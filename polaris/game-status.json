@@ -3,13 +3,13 @@
   "focus": {
     "away": "TOR",
     "away_score": 0,
-    "away_sog": 2,
-    "detail": "1st \u00b7 08:29",
+    "away_sog": 3,
+    "detail": "1st \u00b7 03:13",
     "game_id": "2026020497",
     "game_state": "LIVE",
     "home": "DAL",
     "home_score": 0,
-    "home_sog": 3,
+    "home_sog": 4,
     "matchup": "TOR at DAL",
     "score": "TOR 0 - DAL 0",
     "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Sat \u00b7 Dec 12 \u00b7 7:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-10T01:07:13.826771+00:00",
+  "updated_at": "2026-12-10T01:15:44.613178+00:00",
   "version": 1
 }
