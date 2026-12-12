@@ -1,21 +1,6 @@
 {
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
-    "away": "TOR",
-    "away_score": 0,
-    "away_sog": null,
-    "detail": "Final",
-    "game_id": "2026020497",
-    "game_state": "OFF",
-    "home": "DAL",
-    "home_score": 3,
-    "home_sog": null,
-    "matchup": "TOR at DAL",
-    "score": "TOR 0 - DAL 3",
-    "start_label": "Wed \u00b7 Dec 9 \u00b7 6:30 PM CT",
-    "state_label": "Latest result"
-  },
-  "next": {
     "away": "STL",
     "away_score": null,
     "away_sog": null,
@@ -28,8 +13,23 @@
     "matchup": "STL at DAL",
     "score": "STL at DAL",
     "start_label": "Sat \u00b7 Dec 12 \u00b7 7:00 PM CT",
+    "state_label": "Today's game"
+  },
+  "next": {
+    "away": "WSH",
+    "away_score": null,
+    "away_sog": null,
+    "detail": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
+    "game_id": "2026020546",
+    "game_state": "FUT",
+    "home": "DAL",
+    "home_score": null,
+    "home_sog": null,
+    "matchup": "WSH at DAL",
+    "score": "WSH at DAL",
+    "start_label": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-10T03:38:09.447136+00:00",
+  "updated_at": "2026-12-12T16:05:04.621689+00:00",
   "version": 1
 }
