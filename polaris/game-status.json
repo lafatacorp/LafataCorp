@@ -4,12 +4,12 @@
     "away": "STL",
     "away_score": 1,
     "away_sog": 4,
-    "detail": "1st \u00b7 01:50",
+    "detail": "1st \u00b7 09:49",
     "game_id": "2026020523",
     "game_state": "LIVE",
     "home": "DAL",
     "home_score": 2,
-    "home_sog": 9,
+    "home_sog": 10,
     "matchup": "STL at DAL",
     "score": "STL 1 - DAL 2",
     "start_label": "Sat \u00b7 Dec 12 \u00b7 7:00 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-13T01:41:57.682963+00:00",
+  "updated_at": "2026-12-13T01:50:54.245636+00:00",
   "version": 1
 }
