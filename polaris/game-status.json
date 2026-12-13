@@ -3,8 +3,8 @@
   "focus": {
     "away": "STL",
     "away_score": 3,
-    "away_sog": 13,
-    "detail": "2nd \u00b7 04:12",
+    "away_sog": 17,
+    "detail": "2nd \u00b7 00:16",
     "game_id": "2026020523",
     "game_state": "LIVE",
     "home": "DAL",
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-13T02:36:55.452824+00:00",
+  "updated_at": "2026-12-13T02:45:59.470193+00:00",
   "version": 1
 }
