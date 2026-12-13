@@ -2,16 +2,16 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "STL",
-    "away_score": 1,
-    "away_sog": 10,
-    "detail": "2nd \u00b7 08:44",
+    "away_score": 3,
+    "away_sog": 13,
+    "detail": "2nd \u00b7 04:12",
     "game_id": "2026020523",
     "game_state": "LIVE",
     "home": "DAL",
-    "home_score": 3,
-    "home_sog": 19,
+    "home_score": 4,
+    "home_sog": 23,
     "matchup": "STL at DAL",
-    "score": "STL 1 - DAL 3",
+    "score": "STL 3 - DAL 4",
     "start_label": "Sat \u00b7 Dec 12 \u00b7 7:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-13T02:26:47.878220+00:00",
+  "updated_at": "2026-12-13T02:36:55.452824+00:00",
   "version": 1
 }
