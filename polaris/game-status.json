@@ -3,17 +3,17 @@
   "focus": {
     "away": "STL",
     "away_score": 4,
-    "away_sog": 23,
-    "detail": "3rd \u00b7 01:57",
+    "away_sog": null,
+    "detail": "Final",
     "game_id": "2026020523",
-    "game_state": "CRIT",
+    "game_state": "FINAL",
     "home": "DAL",
     "home_score": 8,
-    "home_sog": 34,
+    "home_sog": null,
     "matchup": "STL at DAL",
     "score": "STL 4 - DAL 8",
     "start_label": "Sat \u00b7 Dec 12 \u00b7 7:00 PM CT",
-    "state_label": "Live now"
+    "state_label": "Latest result"
   },
   "next": {
     "away": "WSH",
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-13T03:40:40.995421+00:00",
+  "updated_at": "2026-12-13T03:49:51.952345+00:00",
   "version": 1
 }
