@@ -1,259 +1,30 @@
 {
   "artifact": "Polaris_Season_Card_Set",
-  "generated_at": "2026-10-08T03:43:59.626661+00:00",
   "mode": "archive",
   "team": "DAL",
   "season": "20252026",
   "season_label": "2025-26",
-  "status": "FINAL_ARCHIVE",
-  "public_model_status": "HOLD_PENDING_FULL_20262027_FORWARD_VALIDATION",
-  "withheld_claims": [
-    "in-house xG and xGF percentiles",
-    "adjusted defensive player rating",
-    "player defense tier or rank",
-    "WAR",
-    "composite Polaris score"
-  ],
-  "source_export_sha256": "72480b6e4924041cf71b6020bfb3dfe8b74476ab8e0c6ee516bf65e9226cfac2",
-  "selection_sha256": "b04c44e1eb4fcd51c5bb41730c48fd798d5cd6f14d7110041f8e5cd666f50a93",
-  "players_requested": 22,
-  "players_rendered": 22,
-  "official_skater_reconciliation": {
-    "source": "stored NHL regular-season boxscore JSON",
-    "fields": [
-      "games_played",
-      "goals",
-      "assists",
-      "points",
-      "shots",
-      "toi_seconds"
-    ],
-    "skaters_checked": 20,
-    "skaters_passed": 20,
-    "skaters_held": 0,
-    "export_rows_with_differences": 5,
-    "card_values_use_official_overlay": true
+  "status": "GOALIES_ONLY",
+  "withdrawal": {
+    "date": "2026-12-13",
+    "scope": "ALL_SKATERS",
+    "reason": "Incorrect on-ice attribution",
+    "notice": "/polaris/#correction"
   },
   "results": [
-    {
-      "player_id": 8480027,
-      "player": "Jason Robertson",
-      "position": "L",
-      "games_played": 82,
-      "status": "RENDERED",
-      "file": "jason_robertson_social.png",
-      "sha256": "f9f9b1e7e6b8b0e1219cfc46754b7a93ef0fdf59b1e467a1a30496b3c08f5e8a",
-      "bytes": 104473
-    },
-    {
-      "player_id": 8482740,
-      "player": "Wyatt Johnston",
-      "position": "C",
-      "games_played": 82,
-      "status": "RENDERED",
-      "file": "wyatt_johnston_social.png",
-      "sha256": "c5a795c9aa5741c56d5ed8a4549437d5cacd95edb993c2e6eeec1725530290c8",
-      "bytes": 102818
-    },
-    {
-      "player_id": 8478449,
-      "player": "Roope Hintz",
-      "position": "C",
-      "games_played": 53,
-      "status": "RENDERED",
-      "file": "roope_hintz_social.png",
-      "sha256": "32d4f563b4636d60cc2f12eb333b2237a7cac3d979924f05af0a6164c1a3ac6c",
-      "bytes": 98804
-    },
-    {
-      "player_id": 8478420,
-      "player": "Mikko Rantanen",
-      "position": "R",
-      "games_played": 64,
-      "status": "RENDERED",
-      "file": "mikko_rantanen_social.png",
-      "sha256": "3b22bd3aab59655ed5026aac22e54c6fa464fe7923d1d10dd81f28a78f4b6c12",
-      "bytes": 99304
-    },
     {
       "player_id": 8479193,
       "player": "Casey DeSmith",
       "position": "G",
-      "games_played": 81,
-      "status": "RENDERED",
       "file": "casey_desmith_social.png",
-      "sha256": "d74aaa60c7a26fde7798f75a50146f256bf85ada55b631f031ed6a50c59a81a3",
-      "bytes": 104258
-    },
-    {
-      "player_id": 8480036,
-      "player": "Miro Heiskanen",
-      "position": "D",
-      "games_played": 77,
-      "status": "RENDERED",
-      "file": "miro_heiskanen_social.png",
-      "sha256": "b76a81e04f8c4ab681718d81983e8ed7949266a6e69525f83da34a634b89c4c9",
-      "bytes": 104488
+      "sha256": "cdd42a923db1b92768e50ed510f25b2d361220ebd18957176a4b630957b047ae"
     },
     {
       "player_id": 8479979,
       "player": "Jake Oettinger",
       "position": "G",
-      "games_played": 82,
-      "status": "RENDERED",
       "file": "jake_oettinger_social.png",
-      "sha256": "4ed5221e47ede68ce4ef6a037bce25434081aedd8babe02df75b74ca89ed24d8",
-      "bytes": 100940
-    },
-    {
-      "player_id": 8475168,
-      "player": "Matt Duchene",
-      "position": "C",
-      "games_played": 57,
-      "status": "RENDERED",
-      "file": "matt_duchene_social.png",
-      "sha256": "f8c659f921dbfcbc8760d7bbf46aa802494dc37bea37b2a6c95f4795e9a2b3df",
-      "bytes": 102234
-    },
-    {
-      "player_id": 8481581,
-      "player": "Thomas Harley",
-      "position": "D",
-      "games_played": 70,
-      "status": "RENDERED",
-      "file": "thomas_harley_social.png",
-      "sha256": "e554e973d72a17dd6d8bb80fb2f554f007d02ccfea2b38a52b2032f5b46622c6",
-      "bytes": 97139
-    },
-    {
-      "player_id": 8480878,
-      "player": "Nils Lundkvist",
-      "position": "D",
-      "games_played": 52,
-      "status": "RENDERED",
-      "file": "nils_lundkvist_social.png",
-      "sha256": "905048566f3fc00e71fa8675ebb36df4f459f6463bb2391cc69596ec5b8b0ba7",
-      "bytes": 96538
-    },
-    {
-      "player_id": 8475794,
-      "player": "Tyler Seguin",
-      "position": "C",
-      "games_played": 27,
-      "status": "RENDERED",
-      "file": "tyler_seguin_social.png",
-      "sha256": "2f5bb60d548bb1ac04ac7975e8ba775286189d5ade372f712570279d60f561e5",
-      "bytes": 97087
-    },
-    {
-      "player_id": 8476902,
-      "player": "Esa Lindell",
-      "position": "D",
-      "games_played": 82,
-      "status": "RENDERED",
-      "file": "esa_lindell_social.png",
-      "sha256": "8dcd42df84dd5cf28846220a1037116d17fce32f7e2646686d29e69acf7fe6d5",
-      "bytes": 99160
-    },
-    {
-      "player_id": 8473994,
-      "player": "Jamie Benn",
-      "position": "L",
-      "games_played": 60,
-      "status": "RENDERED",
-      "file": "jamie_benn_social.png",
-      "sha256": "17dd40ae2d1061f9ccee1c2cf987b45370bc85972bd11b7b413749392ca7d24f",
-      "bytes": 97578
-    },
-    {
-      "player_id": 8484829,
-      "player": "Justin Hryckowian",
-      "position": "C",
-      "games_played": 81,
-      "status": "RENDERED",
-      "file": "justin_hryckowian_social.png",
-      "sha256": "84a438b085656894208773b8a67408c4b3335e7f9f70facb524799c4ab08e551",
-      "bytes": 102133
-    },
-    {
-      "player_id": 8475755,
-      "player": "Alexander Petrovic",
-      "position": "D",
-      "games_played": 54,
-      "status": "RENDERED",
-      "file": "alexander_petrovic_social.png",
-      "sha256": "2af84820d67d104db4b52a558c56a09dd308bccbe4033570a3a946e69bc0e80e",
-      "bytes": 97521
-    },
-    {
-      "player_id": 8483425,
-      "player": "Lian Bichsel",
-      "position": "D",
-      "games_played": 50,
-      "status": "RENDERED",
-      "file": "lian_bichsel_social.png",
-      "sha256": "d98c3ebdd6ae17c1ff59248e71353b7135756c96098d4f4ce58c0245275af50f",
-      "bytes": 97661
-    },
-    {
-      "player_id": 8477454,
-      "player": "Adam Erne",
-      "position": "L",
-      "games_played": 45,
-      "status": "RENDERED",
-      "file": "adam_erne_social.png",
-      "sha256": "efc2d3cca56cf0be4961531cd66a15ff369160ed325be0597a8b005e5b13afe5",
-      "bytes": 97020
-    },
-    {
-      "player_id": 8479351,
-      "player": "Sam Steel",
-      "position": "C",
-      "games_played": 73,
-      "status": "RENDERED",
-      "file": "sam_steel_social.png",
-      "sha256": "944dceb9a060a032506d814126708ee68e1d9aea3989de8417d393bf0816c4e4",
-      "bytes": 96701
-    },
-    {
-      "player_id": 8476889,
-      "player": "Radek Faksa",
-      "position": "C",
-      "games_played": 58,
-      "status": "RENDERED",
-      "file": "radek_faksa_social.png",
-      "sha256": "e4d5b984f8e097f47eebd551168160b7e9a1dd3a71cb4531c318047bf7bc66b7",
-      "bytes": 97331
-    },
-    {
-      "player_id": 8480950,
-      "player": "Ilya Lyubushkin",
-      "position": "D",
-      "games_played": 53,
-      "status": "RENDERED",
-      "file": "ilya_lyubushkin_social.png",
-      "sha256": "32024bfbfa4c9c4691a8fe172d7bb2da73b40c1a8033b1e528f5f4249529c03b",
-      "bytes": 99400
-    },
-    {
-      "player_id": 8476278,
-      "player": "Colin Blackwell",
-      "position": "C",
-      "games_played": 70,
-      "status": "RENDERED",
-      "file": "colin_blackwell_social.png",
-      "sha256": "80cd8b6ff2ed7b777b4234dc160098d7825295cf1abe7b88c275f9ab5447487f",
-      "bytes": 97388
-    },
-    {
-      "player_id": 8480840,
-      "player": "Oskar B\u00e4ck",
-      "position": "C",
-      "games_played": 72,
-      "status": "RENDERED",
-      "file": "oskar_back_social.png",
-      "sha256": "9d1316d70214d1eb1154bcda370aba92fc0cc138919421b2d30e2899c3946783",
-      "bytes": 96658
+      "sha256": "4b68ee02b316f33fb4e5cca4ad55fc21eb08d2cda4ffc565bc5c65806d833627"
     }
   ]
 }
