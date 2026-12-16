@@ -3,13 +3,13 @@
   "focus": {
     "away": "WSH",
     "away_score": 3,
-    "away_sog": 19,
-    "detail": "3rd \u00b7 11:24",
+    "away_sog": 21,
+    "detail": "3rd \u00b7 04:08",
     "game_id": "2026020546",
-    "game_state": "LIVE",
+    "game_state": "CRIT",
     "home": "DAL",
     "home_score": 1,
-    "home_sog": 20,
+    "home_sog": 24,
     "matchup": "WSH at DAL",
     "score": "WSH 3 - DAL 1",
     "start_label": "Tue \u00b7 Dec 15 \u00b7 8:30 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Thu \u00b7 Dec 17 \u00b7 7:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-16T05:01:15.607942+00:00",
+  "updated_at": "2026-12-16T05:12:58.216082+00:00",
   "version": 1
 }
