@@ -3,8 +3,8 @@
   "focus": {
     "away": "WSH",
     "away_score": 2,
-    "away_sog": 17,
-    "detail": "2nd \u00b7 03:13",
+    "away_sog": 18,
+    "detail": "3rd \u00b7 16:08",
     "game_id": "2026020546",
     "game_state": "LIVE",
     "home": "DAL",
@@ -30,6 +30,6 @@
     "start_label": "Thu \u00b7 Dec 17 \u00b7 7:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-16T04:38:22.588827+00:00",
+  "updated_at": "2026-12-16T04:50:31.115807+00:00",
   "version": 1
 }
