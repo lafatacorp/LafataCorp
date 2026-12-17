@@ -12,7 +12,7 @@
 <text x="612.0" y="153.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#9fb1cd" text-anchor="middle">FINAL</text>
 <text x="72.0" y="218.0" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#8aa0c0" text-anchor="start">2026-10-29 / AMERICAN AIRLINES CENTER</text>
 <text x="1528.0" y="138.0" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="900" fill="#f4f9ff" text-anchor="end">Shot Map</text>
-<text x="1528.0" y="180.0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#8aa0c0" text-anchor="end">shot origins &amp; chance quality</text>
+<text x="1528.0" y="180.0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#8aa0c0" text-anchor="end">Shot origins by attacking direction</text>
 <rect x="72" y="252" width="692" height="122" fill="#0c1727" stroke="#1d3447"/>
 <rect x="92" y="275" width="10" height="10" fill="#2fbe83"/>
 <text x="116.0" y="287.0" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#f4f9ff" text-anchor="start">DAL CREATED</text>
@@ -57,85 +57,209 @@
 <rect x="153.0" y="683.5" width="24" height="48" fill="none" stroke="#dce7f7" stroke-opacity=".75" stroke-width="3"/>
 <path d="M1423.0 567.5 A140 140 0 0 0 1423.0 847.5" fill="none" stroke="#5fe6da" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 10"/>
 <rect x="1423.0" y="683.5" width="24" height="48" fill="none" stroke="#dce7f7" stroke-opacity=".75" stroke-width="3"/>
+<g data-event="55">
 <circle cx="296.0" cy="553.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="68">
 <circle cx="296.0" cy="665.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="106">
 <circle cx="310.0" cy="826.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="111">
 <circle cx="373.0" cy="875.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="112">
 <circle cx="310.0" cy="658.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="113">
 <circle cx="611.0" cy="679.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="200">
 <circle cx="499.0" cy="959.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="209">
 <circle cx="324.0" cy="560.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="301">
 <circle cx="247.0" cy="672.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="229">
 <polygon points="317.0,777.5 320.5,788.0 331.0,791.5 320.5,795.0 317.0,805.5 313.5,795.0 303.0,791.5 313.5,788.0" fill="#f4f9ff" stroke="#2fbe83" stroke-width="3"/>
+</g>
+<g data-event="554">
 <circle cx="205.0" cy="756.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="559">
 <circle cx="408.0" cy="651.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="561">
 <circle cx="275.0" cy="798.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="567">
 <circle cx="527.0" cy="672.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="600">
 <circle cx="282.0" cy="651.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="613">
 <polygon points="310.0,602.5 313.5,613.0 324.0,616.5 313.5,620.0 310.0,630.5 306.5,620.0 296.0,616.5 306.5,613.0" fill="#f4f9ff" stroke="#2fbe83" stroke-width="3"/>
+</g>
+<g data-event="620">
 <circle cx="254.0" cy="854.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="666">
 <circle cx="289.0" cy="588.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="674">
 <circle cx="240.0" cy="749.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="755">
 <circle cx="387.0" cy="525.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="788">
 <circle cx="408.0" cy="805.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="805">
 <circle cx="338.0" cy="476.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="828">
 <circle cx="338.0" cy="721.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="837">
 <circle cx="156.0" cy="616.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="906">
 <circle cx="758.0" cy="511.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="920">
 <circle cx="541.0" cy="441.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
-<circle cx="800.0" cy="714.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="305">
+<circle cx="800.0" cy="700.5" r="7" fill="#2fbe83" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="975">
 <circle cx="240.0" cy="742.5" r="7" fill="none" stroke="#2fbe83" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="129">
 <circle cx="1073.0" cy="595.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="157">
 <polygon points="1353.0,805.5 1356.5,816.0 1367.0,819.5 1356.5,823.0 1353.0,833.5 1349.5,823.0 1339.0,819.5 1349.5,816.0" fill="#f4f9ff" stroke="#8ab4ff" stroke-width="3"/>
+</g>
+<g data-event="163">
 <circle cx="1213.0" cy="658.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="184">
 <circle cx="1094.0" cy="770.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="185">
 <circle cx="1381.0" cy="735.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="191">
 <circle cx="1311.0" cy="882.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="197">
 <circle cx="1045.0" cy="910.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="198">
 <circle cx="1164.0" cy="574.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="199">
 <circle cx="1052.0" cy="721.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="274">
 <polygon points="1367.0,686.5 1370.5,697.0 1381.0,700.5 1370.5,704.0 1367.0,714.5 1363.5,704.0 1353.0,700.5 1363.5,697.0" fill="#f4f9ff" stroke="#8ab4ff" stroke-width="3"/>
+</g>
+<g data-event="280">
 <circle cx="1269.0" cy="588.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="401">
 <polygon points="1416.0,728.5 1419.5,739.0 1430.0,742.5 1419.5,746.0 1416.0,756.5 1412.5,746.0 1402.0,742.5 1412.5,739.0" fill="#f4f9ff" stroke="#8ab4ff" stroke-width="3"/>
+</g>
+<g data-event="294">
 <circle cx="1206.0" cy="819.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="391">
 <circle cx="1213.0" cy="553.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="397">
 <circle cx="877.0" cy="861.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="586">
 <circle cx="1192.0" cy="868.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="588">
 <circle cx="1367.0" cy="707.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="402">
 <polygon points="1395.0,728.5 1398.5,739.0 1409.0,742.5 1398.5,746.0 1395.0,756.5 1391.5,746.0 1381.0,742.5 1391.5,739.0" fill="#f4f9ff" stroke="#8ab4ff" stroke-width="3"/>
+</g>
+<g data-event="639">
 <circle cx="1150.0" cy="966.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="640">
 <circle cx="1052.0" cy="658.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="697">
 <circle cx="1423.0" cy="658.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="698">
 <circle cx="1010.0" cy="924.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="750">
 <circle cx="1304.0" cy="805.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="772">
 <circle cx="1234.0" cy="812.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="774">
 <circle cx="1199.0" cy="518.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="797">
 <circle cx="1234.0" cy="581.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="808">
 <circle cx="1129.0" cy="854.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="927">
 <circle cx="1276.0" cy="539.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="932">
 <circle cx="1311.0" cy="805.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
+<g data-event="949">
 <circle cx="1381.0" cy="798.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="955">
 <circle cx="1374.0" cy="742.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
-<circle cx="1367.0" cy="861.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="976">
+<circle cx="233.0" cy="553.5" r="7" fill="none" stroke="#8ab4ff" stroke-width="3" opacity=".85"/>
+</g>
+<g data-event="979">
 <polygon points="1304.0,728.5 1307.5,739.0 1318.0,742.5 1307.5,746.0 1304.0,756.5 1300.5,746.0 1290.0,742.5 1300.5,739.0" fill="#f4f9ff" stroke="#8ab4ff" stroke-width="3"/>
+</g>
+<g data-event="984">
 <circle cx="1269.0" cy="749.5" r="7" fill="#8ab4ff" stroke="#060b14" stroke-width="2"/>
+</g>
 <rect x="72" y="1038" width="670" height="112" fill="#0c1727" stroke="#1d3447"/>
 <text x="94.0" y="1070.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#cfdcef" text-anchor="start">✦ DAL SHOT MIX · SOG ONLY</text>
-<text x="94.0" y="1102.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">SNAP</text>
-<rect x="220" y="1092" width="340.0" height="9" fill="#2fbe83"/>
-<text x="578.0" y="1102.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">12</text>
-<text x="94.0" y="1120.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">TIP-IN</text>
-<rect x="220" y="1110" width="85.0" height="9" fill="#2fbe83"/>
-<text x="578.0" y="1120.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">3</text>
-<text x="94.0" y="1138.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">BACKHAND</text>
-<rect x="220" y="1128" width="56.7" height="9" fill="#2fbe83"/>
-<text x="578.0" y="1138.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">2</text>
-<text x="94.0" y="1156.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">WRIST</text>
-<rect x="220" y="1146" width="28.3" height="9" fill="#2fbe83"/>
-<text x="578.0" y="1156.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">1</text>
-<text x="94.0" y="1174.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">SLAP</text>
-<rect x="220" y="1164" width="28.3" height="9" fill="#2fbe83"/>
-<text x="578.0" y="1174.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">1</text>
+<text x="94.0" y="1089.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">SNAP</text>
+<rect x="220" y="1079" width="340.0" height="9" fill="#2fbe83"/>
+<text x="578.0" y="1089.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">12</text>
+<text x="94.0" y="1103.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">TIP-IN</text>
+<rect x="220" y="1093" width="85.0" height="9" fill="#2fbe83"/>
+<text x="578.0" y="1103.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">3</text>
+<text x="94.0" y="1117.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">BACKHAND</text>
+<rect x="220" y="1107" width="56.7" height="9" fill="#2fbe83"/>
+<text x="578.0" y="1117.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">2</text>
+<text x="94.0" y="1131.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">WRIST</text>
+<rect x="220" y="1121" width="28.3" height="9" fill="#2fbe83"/>
+<text x="578.0" y="1131.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">1</text>
+<text x="94.0" y="1145.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb1cd" text-anchor="start">SLAP</text>
+<rect x="220" y="1135" width="28.3" height="9" fill="#2fbe83"/>
+<text x="578.0" y="1145.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#f4f9ff" text-anchor="start">1</text>
 <rect x="758" y="1038" width="350" height="112" fill="#0c1727" stroke="#1d3447"/>
 <text x="780.0" y="1070.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#cfdcef" text-anchor="start">LEGEND</text>
 <polygon points="792.0,1094.0 794.0,1100.0 800.0,1102.0 794.0,1104.0 792.0,1110.0 790.0,1104.0 784.0,1102.0 790.0,1100.0" fill="#f4f9ff" stroke="#2fbe83" stroke-width="3"/>
@@ -146,11 +270,10 @@
 <text x="1018.0" y="1108.0" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#f4f9ff" text-anchor="start">MISSED</text>
 <text x="780.0" y="1132.0" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#6f86a8" text-anchor="start">BLOCKED ATTEMPTS COUNTED, NOT PLOTTED</text>
 <rect x="1124" y="1038" width="404" height="112" fill="#0c1727" stroke="#1d3447"/>
-<text x="1146.0" y="1070.0" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#cfdcef" text-anchor="start">RECONCILIATION GATE</text>
-<text x="1504.0" y="1070.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="900" fill="#3ad07a" text-anchor="end">✓ PASS</text>
+<text x="1146.0" y="1070.0" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800" fill="#cfdcef" text-anchor="start">BOX SCORE / SHOOTOUT EXCLUDED FROM MAP</text>
 <text x="1146.0" y="1108.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#dce7f7" text-anchor="start">DAL  SOG 19/19   GOALS 2/2   ATT 38</text>
 <text x="1146.0" y="1133.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#dce7f7" text-anchor="start">MTL  SOG 21/21   GOALS 5/5   ATT 45</text>
-<text x="72.0" y="1178.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6f86a8" text-anchor="start">Derived from NHL public play-by-play. Chance quality: Polaris in-house xG.</text>
+<text x="72.0" y="1178.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6f86a8" text-anchor="start">Source: NHL play-by-play and box score</text>
 <text x="800.0" y="1178.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" fill="#5fe6da" text-anchor="middle">✦ POLARIS</text>
-<text x="1528.0" y="1178.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6f86a8" text-anchor="end">UNIFORM DOTS · XG SIZING GATED</text>
+<text x="1528.0" y="1178.0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#6f86a8" text-anchor="end">CORRECTED DEC 16, 2026</text>
 </svg>

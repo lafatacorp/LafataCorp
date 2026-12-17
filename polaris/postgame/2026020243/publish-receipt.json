@@ -1,21 +1,35 @@
 {
-  "artifact": "Polaris_Public_Postgame_Receipt",
-  "card_count": 19,
   "game_id": "2026020243",
-  "gates": {
-    "all_package_gates_passed": true,
-    "game_in_season_aggregate": true,
-    "manifest_game_matches": true,
-    "package_has_cards": true,
-    "package_passed": true,
-    "production_mode": true,
-    "season_aggregate_passed": true,
-    "source_package_did_not_publish": true
+  "date": "2026-12-16",
+  "status": "CORRECTED_FACTS_ONLY",
+  "analytics_status": "WITHDRAWN",
+  "notice": "/polaris/#shot-correction",
+  "superseded_receipt_sha256": "db2487177c22d704ae27e57e20c5c28f0dc313c021fa7a41994bcbcc15157e9c",
+  "source_sha256": {
+    "play_by_play.json": "b15c62bad1dbf64be67d1c31f5b0d0ef0046be1b848259e4a56d5a2545d4ef74",
+    "boxscore.json": "efdf14338043507ecbd642ba17c5344a5c690005cae3b0fa89cd0fcddea25346"
   },
-  "generated_at": "2026-11-17T05:30:29.882924+00:00",
-  "package_manifest_sha256": "4997a9ad075883e8da28f4af03520d7144c8c155cde6b7336764e4aaf27c4483",
-  "season_aggregate_sha256": "0d3a70f6562139270a2f3a105c26912016253bf523edce2334f34c7a47d8661c",
-  "shot_map_sha256": "7b796dfae4e355cdf2a4d48d555b836de2e450e03c9af1cd7901c410700c3da0",
-  "status": "PASS_PUBLICATION_GATES",
-  "version": 1
+  "card_count": 19,
+  "shot_map_sha256": "8fb5fd95b00265fbf413bd6c13ab0cd7bcc744bf6d0fe9ee94481f11d2849d0f",
+  "cards_sha256": {
+    "8473994_jamie_benn.jpg": "2272adfb6ff3d16efa33f8cea30ec2c86fb229d785c0bb82b9ee4d315b925211",
+    "8474102_david_perron.jpg": "4d25b445af00d73bf698bf5a916c06ebaa9028069842bc374492db74dc105238",
+    "8474574_tyler_myers.jpg": "56fff1601a11ed5387e473778d5f73112d1a4e6cd3bb946f944be9101afc916d",
+    "8475794_tyler_seguin.jpg": "c5e735fbcced75ea3157375378b23d9829abacfdccf7eff164c689ed6aa9de0c",
+    "8476889_radek_faksa.jpg": "5e230ea7e9608427af380a1cf3a41a874892849f4d4e915e3b76dde6bcd6ef19",
+    "8476902_esa_lindell.jpg": "18d52d3af1e65a481d3ecce5dea19a8a6e5ae95668cc500ae0111ed50a44e371",
+    "8478420_mikko_rantanen.jpg": "a6b7e671c0df1a7923b6a6ec17284ca8b6cc918b331d330871b839829675f07f",
+    "8478449_roope_hintz.jpg": "a7d6af61107fda4153bbfee3b6c8cbb0c2625c3cff761868c1879a52b7b5e6a8",
+    "8479351_sam_steel.jpg": "e0f3e1f7a2acf077b9f33861eca80f232defd827afc4fa0de7d15681ad60b425",
+    "8479979_jake_oettinger.jpg": "96dbfff71e9a1cbe358563694a255866b266fd893ead7a22c5a7069a749bf057",
+    "8480027_jason_robertson.jpg": "c970806506b7cec2235c1ef51b0389d84b67f9416a847dcf3f93c954bec4a307",
+    "8480036_miro_heiskanen.jpg": "08a16ddd1ec55748e6fb0d1d1aecc876a9c042bffedf8fe0233c4560f3e7593b",
+    "8480878_nils_lundkvist.jpg": "93773abc2a4b1d8a0b97ddae74501be6898e71569ad56c7872a66308c9c4ddbf",
+    "8481581_thomas_harley.jpg": "35937d46dd7d40d2db488ea517c6b2a27556467e884922c8209190f06edd47e2",
+    "8481641_joel_kiviranta.jpg": "3dff9c8a872a2978114753067be0dafa13318adb687a897f0ec47bc38b5146e8",
+    "8482740_wyatt_johnston.jpg": "adf0add13a56b691a269dda4d5bf8275580667744ed0873428ff583b2349f705",
+    "8483425_lian_bichsel.jpg": "635c7469a380311b8699964c692b9febb299639d2c066293db60e2ad4a73815b",
+    "8484829_justin_hryckowian.jpg": "14f1641e7338a12f23296844325ae374769768513586809715fe3b3fe0443577",
+    "8484938_arttu_hyry.jpg": "d2dc085d1ea05c18e9ed2e38d58bd644db953be555139beb34eab0c62c45d922"
+  }
 }
