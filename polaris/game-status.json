@@ -4,7 +4,7 @@
     "away": "DAL",
     "away_score": 0,
     "away_sog": 9,
-    "detail": "2nd \u00b7 10:23",
+    "detail": "2nd \u00b7 00:25",
     "game_id": "2026020557",
     "game_state": "LIVE",
     "home": "EDM",
@@ -30,6 +30,6 @@
     "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-18T02:52:56.620149+00:00",
+  "updated_at": "2026-12-18T03:02:54.705314+00:00",
   "version": 1
 }
