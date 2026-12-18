@@ -3,17 +3,17 @@
   "focus": {
     "away": "DAL",
     "away_score": 1,
-    "away_sog": 22,
-    "detail": "3rd \u00b7 02:12",
+    "away_sog": null,
+    "detail": "Final",
     "game_id": "2026020557",
-    "game_state": "CRIT",
+    "game_state": "FINAL",
     "home": "EDM",
     "home_score": 5,
-    "home_sog": 26,
+    "home_sog": null,
     "matchup": "DAL at EDM",
     "score": "DAL 1 - EDM 5",
     "start_label": "Thu \u00b7 Dec 17 \u00b7 7:00 PM CT",
-    "state_label": "Live now"
+    "state_label": "Latest result"
   },
   "next": {
     "away": "DAL",
@@ -30,6 +30,6 @@
     "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-18T03:42:56.606614+00:00",
+  "updated_at": "2026-12-18T03:53:58.056851+00:00",
   "version": 1
 }
