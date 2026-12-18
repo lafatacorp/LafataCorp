@@ -2,16 +2,16 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "DAL",
-    "away_score": 1,
-    "away_sog": 14,
-    "detail": "3rd \u00b7 10:53",
+    "away_score": 2,
+    "away_sog": 21,
+    "detail": "3rd \u00b7 07:03",
     "game_id": "2026020557",
     "game_state": "LIVE",
     "home": "EDM",
     "home_score": 4,
     "home_sog": 25,
     "matchup": "DAL at EDM",
-    "score": "DAL 1 - EDM 4",
+    "score": "DAL 2 - EDM 4",
     "start_label": "Thu \u00b7 Dec 17 \u00b7 7:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-18T03:23:29.296867+00:00",
+  "updated_at": "2026-12-18T03:33:56.275233+00:00",
   "version": 1
 }
