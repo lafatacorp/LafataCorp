@@ -2,16 +2,16 @@
   "artifact": "Polaris_Dallas_Game_Status",
   "focus": {
     "away": "DAL",
-    "away_score": 1,
-    "away_sog": 21,
-    "detail": "3rd \u00b7 14:40",
+    "away_score": 2,
+    "away_sog": 24,
+    "detail": "3rd \u00b7 09:58",
     "game_id": "2026020574",
     "game_state": "LIVE",
     "home": "WPG",
     "home_score": 3,
-    "home_sog": 17,
+    "home_sog": 20,
     "matchup": "DAL at WPG",
-    "score": "DAL 1 - WPG 3",
+    "score": "DAL 2 - WPG 3",
     "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Sun \u00b7 Dec 20 \u00b7 4:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-20T02:14:55.103712+00:00",
+  "updated_at": "2026-12-20T02:23:42.827589+00:00",
   "version": 1
 }
