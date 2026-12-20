@@ -4,14 +4,14 @@
     "away": "DAL",
     "away_score": 1,
     "away_sog": 13,
-    "detail": "1st \u00b7 08:48",
+    "detail": "1st \u00b7 02:47",
     "game_id": "2026020574",
     "game_state": "LIVE",
     "home": "WPG",
-    "home_score": 0,
-    "home_sog": 2,
+    "home_score": 1,
+    "home_sog": 6,
     "matchup": "DAL at WPG",
-    "score": "DAL 1 - WPG 0",
+    "score": "DAL 1 - WPG 1",
     "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
     "state_label": "Live now"
   },
@@ -30,6 +30,6 @@
     "start_label": "Sun \u00b7 Dec 20 \u00b7 4:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-20T00:37:39.504756+00:00",
+  "updated_at": "2026-12-20T00:46:35.805296+00:00",
   "version": 1
 }
