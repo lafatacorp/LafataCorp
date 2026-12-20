@@ -4,7 +4,7 @@
     "away": "DAL",
     "away_score": 3,
     "away_sog": 31,
-    "detail": "2nd \u00b7 10:40",
+    "detail": "2nd \u00b7 01:41",
     "game_id": "2026020580",
     "game_state": "LIVE",
     "home": "WPG",
@@ -30,6 +30,6 @@
     "start_label": "Tue \u00b7 Dec 22 \u00b7 7:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-20T23:50:35.131552+00:00",
+  "updated_at": "2026-12-20T23:59:34.798329+00:00",
   "version": 1
 }
