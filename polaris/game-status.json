@@ -3,13 +3,13 @@
   "focus": {
     "away": "DAL",
     "away_score": 2,
-    "away_sog": 28,
-    "detail": "3rd \u00b7 05:55",
+    "away_sog": 32,
+    "detail": "3rd \u00b7 02:22",
     "game_id": "2026020574",
-    "game_state": "LIVE",
+    "game_state": "CRIT",
     "home": "WPG",
     "home_score": 3,
-    "home_sog": 24,
+    "home_sog": 26,
     "matchup": "DAL at WPG",
     "score": "DAL 2 - WPG 3",
     "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
@@ -30,6 +30,6 @@
     "start_label": "Sun \u00b7 Dec 20 \u00b7 4:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-20T02:32:24.213002+00:00",
+  "updated_at": "2026-12-20T02:41:38.789072+00:00",
   "version": 1
 }
