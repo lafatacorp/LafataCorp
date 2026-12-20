@@ -6,7 +6,7 @@
     "away_sog": null,
     "detail": "Final",
     "game_id": "2026020574",
-    "game_state": "FINAL",
+    "game_state": "OFF",
     "home": "WPG",
     "home_score": 4,
     "home_sog": null,
@@ -30,6 +30,6 @@
     "start_label": "Sun \u00b7 Dec 20 \u00b7 4:00 PM CT",
     "state_label": "Next game"
   },
-  "updated_at": "2026-12-20T02:50:24.591100+00:00",
+  "updated_at": "2026-12-20T03:37:18.511928+00:00",
   "version": 1
 }
