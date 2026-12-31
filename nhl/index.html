@@ -142,6 +142,8 @@
   color:var(--muted);cursor:pointer}
 .flt[aria-selected="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
 .filters{display:flex;gap:24px}
+.log-more{min-height:44px;margin-top:8px;padding:0;border:0;background:none;font-weight:500;
+  font-size:15px;color:var(--ink);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
 .scroller{overflow-x:auto}
 .tbl{width:100%;border-collapse:collapse;font-size:16px;min-width:820px}
 .tbl th{text-align:left;font-size:13px;font-weight:500;color:var(--muted);
@@ -2357,6 +2359,7 @@
         <td data-label="Result"><span class="wl w">W</span></td>
         <td data-label="Return" class="r up" style="font-weight:600">+0.8%</td>
       </tr></tbody></table></div><!-- /RESULTS -->
+  <button type="button" class="log-more" id="log-more" aria-expanded="false" hidden>Show all results</button>
   <p class="lbl key-note"><span class="wl w">W</span> won in regulation <span class="wl w ot">OTW</span> won past regulation <span class="wl l">L</span> lost in regulation <span class="wl l ot">OTL</span> lost past regulation. A game that reaches overtime is close to a coin flip, so the badge says which.</p>
 </section>
 
@@ -2429,18 +2432,39 @@
 
 <script>
 // Results filter. Rows carry data-sys; the buttons just show and hide.
+// Only the newest SHOWN rows of the active filter are visible until "Show all".
 (function () {
+  var SHOWN = 5;
   var tabs = document.querySelectorAll('.flt');
-  if (!tabs.length) return;
+  var more = document.getElementById('log-more');
+  var rows = document.querySelectorAll('tr[data-sys]');
+  if (!rows.length) return;
+  var sys = 'all', expanded = false;
+  function apply() {
+    var n = 0;
+    rows.forEach(function (tr) {
+      var match = sys === 'all' || tr.dataset.sys === sys;
+      if (match) n++;
+      tr.hidden = !match || (!expanded && n > SHOWN);
+    });
+    if (!more) return;
+    more.hidden = n <= SHOWN;
+    more.setAttribute('aria-expanded', String(expanded));
+    more.textContent = expanded ? 'Show fewer' : 'Show all ' + n + ' results';
+  }
   tabs.forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var sys = btn.dataset.sys;
+      sys = btn.dataset.sys;
       tabs.forEach(function (b) { b.setAttribute('aria-selected', String(b === btn)); });
-      document.querySelectorAll('tr[data-sys]').forEach(function (tr) {
-        tr.hidden = !(sys === 'all' || tr.dataset.sys === sys);
-      });
+      apply();
     });
   });
+  if (more) more.addEventListener('click', function () {
+    expanded = !expanded;
+    apply();
+    if (!expanded) more.closest('section').scrollIntoView({block: 'start'});
+  });
+  apply();
 })();
 
 // A logo file that 404s falls back to the three-letter code already on the tile.
