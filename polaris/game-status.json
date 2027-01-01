@@ -1,41 +1,41 @@
 {
   "artifact": "Polaris_Dallas_Game_Status",
   "box": {
-    "away_sog": 28,
-    "home_sog": 26,
-    "id": "2026020627",
+    "away_sog": 23,
+    "home_sog": 32,
+    "id": "2026020649",
     "skaters": [
       {
         "assists": 0,
         "goals": 0,
         "name": "O. B\u00e4ck",
         "position": "C",
-        "shots": 0,
-        "toi": "15:21"
+        "shots": 1,
+        "toi": "14:39"
+      },
+      {
+        "assists": 2,
+        "goals": 0,
+        "name": "J. Benn",
+        "position": "L",
+        "shots": 2,
+        "toi": "17:31"
       },
       {
         "assists": 0,
         "goals": 0,
-        "name": "J. Benn",
-        "position": "L",
-        "shots": 0,
-        "toi": "20:27"
+        "name": "C. Blackwell",
+        "position": "C",
+        "shots": 1,
+        "toi": "12:56"
       },
       {
         "assists": 1,
         "goals": 0,
-        "name": "C. Blackwell",
-        "position": "C",
-        "shots": 2,
-        "toi": "13:47"
-      },
-      {
-        "assists": 0,
-        "goals": 0,
         "name": "D. Perron",
         "position": "L",
-        "shots": 4,
-        "toi": "14:19"
+        "shots": 0,
+        "toi": "11:46"
       },
       {
         "assists": 0,
@@ -43,31 +43,23 @@
         "name": "S. Steel",
         "position": "C",
         "shots": 1,
-        "toi": "17:00"
+        "toi": "16:17"
       },
       {
         "assists": 0,
         "goals": 0,
         "name": "J. Kiviranta",
         "position": "L",
-        "shots": 0,
-        "toi": "16:05"
+        "shots": 1,
+        "toi": "13:21"
       },
       {
         "assists": 0,
-        "goals": 0,
+        "goals": 1,
         "name": "R. Hintz",
         "position": "C",
-        "shots": 3,
-        "toi": "17:43"
-      },
-      {
-        "assists": 0,
-        "goals": 0,
-        "name": "A. Hyry",
-        "position": "R",
-        "shots": 2,
-        "toi": "14:36"
+        "shots": 1,
+        "toi": "15:16"
       },
       {
         "assists": 0,
@@ -75,39 +67,55 @@
         "name": "M. Seminoff",
         "position": "R",
         "shots": 2,
-        "toi": "09:29"
+        "toi": "07:17"
+      },
+      {
+        "assists": 0,
+        "goals": 0,
+        "name": "D. Hryckowian",
+        "position": "R",
+        "shots": 0,
+        "toi": "09:35"
       },
       {
         "assists": 1,
         "goals": 0,
         "name": "J. Hryckowian",
         "position": "C",
-        "shots": 1,
-        "toi": "20:34"
+        "shots": 2,
+        "toi": "19:57"
       },
       {
-        "assists": 0,
+        "assists": 1,
         "goals": 2,
         "name": "W. Johnston",
         "position": "C",
-        "shots": 8,
-        "toi": "23:20"
+        "shots": 3,
+        "toi": "22:15"
       },
       {
-        "assists": 0,
+        "assists": 1,
+        "goals": 0,
+        "name": "T. Seguin",
+        "position": "C",
+        "shots": 5,
+        "toi": "17:25"
+      },
+      {
+        "assists": 2,
         "goals": 0,
         "name": "M. Heiskanen",
         "position": "D",
-        "shots": 0,
-        "toi": "23:27"
+        "shots": 4,
+        "toi": "22:12"
       },
       {
         "assists": 0,
         "goals": 0,
         "name": "N. Lundkvist",
         "position": "D",
-        "shots": 0,
-        "toi": "16:11"
+        "shots": 1,
+        "toi": "18:26"
       },
       {
         "assists": 0,
@@ -115,15 +123,7 @@
         "name": "L. Bichsel",
         "position": "D",
         "shots": 1,
-        "toi": "12:24"
-      },
-      {
-        "assists": 0,
-        "goals": 0,
-        "name": "K. Capobianco",
-        "position": "D",
-        "shots": 0,
-        "toi": "10:58"
+        "toi": "17:02"
       },
       {
         "assists": 0,
@@ -131,43 +131,43 @@
         "name": "E. Lindell",
         "position": "D",
         "shots": 1,
-        "toi": "18:11"
+        "toi": "19:48"
       },
       {
         "assists": 0,
-        "goals": 0,
+        "goals": 1,
         "name": "T. Harley",
         "position": "D",
-        "shots": 0,
-        "toi": "23:09"
+        "shots": 4,
+        "toi": "23:23"
       },
       {
         "assists": 0,
         "goals": 0,
         "name": "T. Myers",
         "position": "D",
-        "shots": 3,
-        "toi": "13:21"
+        "shots": 2,
+        "toi": "15:11"
       }
     ]
   },
   "focus": {
     "away": "NYR",
     "away_score": 5,
-    "away_sog": 23,
+    "away_sog": null,
     "date": "2026-12-31",
-    "detail": "3rd \u00b7 00:24",
-    "finish": null,
+    "detail": "Final",
+    "finish": "REG",
     "game_id": "2026020649",
-    "game_state": "CRIT",
+    "game_state": "FINAL",
     "home": "DAL",
     "home_score": 4,
-    "home_sog": 31,
+    "home_sog": null,
     "matchup": "NYR at DAL",
     "score": "NYR 5 - DAL 4",
     "start": "2027-01-01T02:00:00Z",
     "start_label": "Thu \u00b7 Dec 31 \u00b7 8:00 PM CT",
-    "state_label": "Live now"
+    "state_label": "Latest result"
   },
   "next": {
     "away": "CHI",
@@ -188,6 +188,24 @@
     "state_label": "Next game"
   },
   "recent": [
+    {
+      "away": "NYR",
+      "away_score": 5,
+      "away_sog": null,
+      "date": "2026-12-31",
+      "detail": "Final",
+      "finish": "REG",
+      "game_id": "2026020649",
+      "game_state": "FINAL",
+      "home": "DAL",
+      "home_score": 4,
+      "home_sog": null,
+      "matchup": "NYR at DAL",
+      "score": "NYR 5 - DAL 4",
+      "start": "2027-01-01T02:00:00Z",
+      "start_label": "Thu \u00b7 Dec 31 \u00b7 8:00 PM CT",
+      "state_label": "Latest result"
+    },
     {
       "away": "DAL",
       "away_score": 2,
@@ -259,46 +277,8 @@
       "start": "2026-12-20T22:00:00Z",
       "start_label": "Sun \u00b7 Dec 20 \u00b7 4:00 PM CT",
       "state_label": "Latest result"
-    },
-    {
-      "away": "DAL",
-      "away_score": 2,
-      "away_sog": null,
-      "date": "2026-12-19",
-      "detail": "Final",
-      "finish": "REG",
-      "game_id": "2026020574",
-      "game_state": "OFF",
-      "home": "WPG",
-      "home_score": 4,
-      "home_sog": null,
-      "matchup": "DAL at WPG",
-      "score": "DAL 2 - WPG 4",
-      "start": "2026-12-20T00:00:00Z",
-      "start_label": "Sat \u00b7 Dec 19 \u00b7 6:00 PM CT",
-      "state_label": "Latest result"
     }
   ],
-  "standing": {
-    "division": "Central",
-    "last10": [
-      5,
-      4,
-      1
-    ],
-    "last5": [
-      2,
-      2,
-      1
-    ],
-    "points": 47,
-    "rank": 6,
-    "record": [
-      22,
-      13,
-      3
-    ]
-  },
-  "updated_at": "2027-01-01T04:44:14.496748+00:00",
+  "updated_at": "2027-01-01T04:45:18.403792+00:00",
   "version": 1
 }
