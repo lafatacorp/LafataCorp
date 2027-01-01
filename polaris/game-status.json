@@ -154,7 +154,7 @@
   "focus": {
     "away": "NYR",
     "away_score": 3,
-    "away_sog": 10,
+    "away_sog": 11,
     "date": "2026-12-31",
     "detail": "2nd \u00b7 10:50",
     "finish": null,
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-01T03:23:42.618164+00:00",
+  "updated_at": "2027-01-01T03:24:25.779677+00:00",
   "version": 1
 }
