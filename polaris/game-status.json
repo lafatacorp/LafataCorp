@@ -156,7 +156,7 @@
     "away_score": 3,
     "away_sog": 10,
     "date": "2026-12-31",
-    "detail": "2nd \u00b7 15:03",
+    "detail": "2nd \u00b7 14:40",
     "finish": null,
     "game_id": "2026020649",
     "game_state": "LIVE",
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-01T03:14:18.740525+00:00",
+  "updated_at": "2027-01-01T03:14:44.011648+00:00",
   "version": 1
 }
