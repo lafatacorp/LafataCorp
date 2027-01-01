@@ -159,7 +159,7 @@
     "detail": "Final",
     "finish": "REG",
     "game_id": "2026020649",
-    "game_state": "FINAL",
+    "game_state": "OFF",
     "home": "DAL",
     "home_score": 4,
     "home_sog": null,
@@ -196,7 +196,7 @@
       "detail": "Final",
       "finish": "REG",
       "game_id": "2026020649",
-      "game_state": "FINAL",
+      "game_state": "OFF",
       "home": "DAL",
       "home_score": 4,
       "home_sog": null,
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-01T04:50:21.508201+00:00",
+  "updated_at": "2027-01-01T05:05:28.078205+00:00",
   "version": 1
 }
