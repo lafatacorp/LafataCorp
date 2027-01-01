@@ -154,15 +154,15 @@
   "focus": {
     "away": "NYR",
     "away_score": 0,
-    "away_sog": 0,
+    "away_sog": 1,
     "date": "2026-12-31",
-    "detail": "1st \u00b7 20:00",
+    "detail": "1st \u00b7 17:22",
     "finish": null,
     "game_id": "2026020649",
     "game_state": "LIVE",
     "home": "DAL",
     "home_score": 0,
-    "home_sog": 0,
+    "home_sog": 2,
     "matchup": "NYR at DAL",
     "score": "NYR 0 - DAL 0",
     "start": "2027-01-01T02:00:00Z",
@@ -292,13 +292,13 @@
       1
     ],
     "points": 47,
-    "rank": 5,
+    "rank": 6,
     "record": [
       22,
       13,
       3
     ]
   },
-  "updated_at": "2027-01-01T02:08:33.293301+00:00",
+  "updated_at": "2027-01-01T02:12:33.318683+00:00",
   "version": 1
 }
