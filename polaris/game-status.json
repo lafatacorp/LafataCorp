@@ -159,7 +159,7 @@
     "detail": "Thu \u00b7 Dec 31 \u00b7 8:00 PM CT",
     "finish": null,
     "game_id": "2026020649",
-    "game_state": "FUT",
+    "game_state": "PRE",
     "home": "DAL",
     "home_score": null,
     "home_sog": null,
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2026-12-31T23:08:08.505463+00:00",
+  "updated_at": "2027-01-01T01:33:19.613508+00:00",
   "version": 1
 }
