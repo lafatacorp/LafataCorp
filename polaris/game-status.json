@@ -154,12 +154,12 @@
   "focus": {
     "away": "NYR",
     "away_score": 5,
-    "away_sog": 21,
+    "away_sog": 22,
     "date": "2026-12-31",
-    "detail": "3rd \u00b7 05:17",
+    "detail": "3rd \u00b7 02:50",
     "finish": null,
     "game_id": "2026020649",
-    "game_state": "LIVE",
+    "game_state": "CRIT",
     "home": "DAL",
     "home_score": 4,
     "home_sog": 28,
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-01T04:35:11.641892+00:00",
+  "updated_at": "2027-01-01T04:40:14.988889+00:00",
   "version": 1
 }
