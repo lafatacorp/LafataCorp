@@ -11,7 +11,7 @@
         "name": "O. B\u00e4ck",
         "position": "C",
         "shots": 1,
-        "toi": "14:39"
+        "toi": "14:40"
       },
       {
         "assists": 2,
@@ -27,7 +27,7 @@
         "name": "C. Blackwell",
         "position": "C",
         "shots": 1,
-        "toi": "12:56"
+        "toi": "12:57"
       },
       {
         "assists": 1,
@@ -59,7 +59,7 @@
         "name": "R. Hintz",
         "position": "C",
         "shots": 1,
-        "toi": "15:40"
+        "toi": "15:39"
       },
       {
         "assists": 0,
@@ -139,7 +139,7 @@
         "name": "T. Harley",
         "position": "D",
         "shots": 4,
-        "toi": "23:47"
+        "toi": "23:46"
       },
       {
         "assists": 0,
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-01T18:07:04.182498+00:00",
+  "updated_at": "2027-01-01T20:07:13.096364+00:00",
   "version": 1
 }
