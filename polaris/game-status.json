@@ -154,9 +154,9 @@
   "focus": {
     "away": "NYR",
     "away_score": 0,
-    "away_sog": 1,
+    "away_sog": 2,
     "date": "2026-12-31",
-    "detail": "1st \u00b7 13:47",
+    "detail": "1st \u00b7 13:17",
     "finish": null,
     "game_id": "2026020649",
     "game_state": "LIVE",
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-01T02:18:39.942988+00:00",
+  "updated_at": "2027-01-01T02:21:29.706218+00:00",
   "version": 1
 }
