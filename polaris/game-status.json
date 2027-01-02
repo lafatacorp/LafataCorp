@@ -152,24 +152,6 @@
     ]
   },
   "focus": {
-    "away": "NYR",
-    "away_score": 5,
-    "away_sog": null,
-    "date": "2026-12-31",
-    "detail": "Final",
-    "finish": "REG",
-    "game_id": "2026020649",
-    "game_state": "OFF",
-    "home": "DAL",
-    "home_score": 4,
-    "home_sog": null,
-    "matchup": "NYR at DAL",
-    "score": "NYR 5 - DAL 4",
-    "start": "2027-01-01T02:00:00Z",
-    "start_label": "Thu \u00b7 Dec 31 \u00b7 8:00 PM CT",
-    "state_label": "Latest result"
-  },
-  "next": {
     "away": "CHI",
     "away_score": null,
     "away_sog": null,
@@ -185,6 +167,24 @@
     "score": "CHI at DAL",
     "start": "2027-01-03T01:00:00Z",
     "start_label": "Sat \u00b7 Jan 2 \u00b7 7:00 PM CT",
+    "state_label": "Today's game"
+  },
+  "next": {
+    "away": "DET",
+    "away_score": null,
+    "away_sog": null,
+    "date": "2027-01-04",
+    "detail": "Mon \u00b7 Jan 4 \u00b7 7:00 PM CT",
+    "finish": null,
+    "game_id": "2026020677",
+    "game_state": "FUT",
+    "home": "DAL",
+    "home_score": null,
+    "home_sog": null,
+    "matchup": "DET at DAL",
+    "score": "DET at DAL",
+    "start": "2027-01-05T01:00:00Z",
+    "start_label": "Mon \u00b7 Jan 4 \u00b7 7:00 PM CT",
     "state_label": "Next game"
   },
   "recent": [
@@ -299,6 +299,6 @@
       3
     ]
   },
-  "updated_at": "2027-01-02T02:07:43.543799+00:00",
+  "updated_at": "2027-01-02T06:08:10.679743+00:00",
   "version": 1
 }
